@@ -1,9 +1,9 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { Button } from './Button'
+import { LincButton } from './Button'
 
-const meta: Meta<typeof Button> = {
-  title: 'Components/Button',
-  component: Button,
+const meta: Meta<typeof LincButton> = {
+  title: 'Components/LincButton',
+  component: LincButton,
   parameters: {
     layout: 'centered',
   },

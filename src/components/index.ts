@@ -1,5 +1,5 @@
 // Component exports
-export { Button } from './Button'
+export { LincButton } from './Button'
 export type { ButtonProps } from './Button'
 
 // Future components will be added here

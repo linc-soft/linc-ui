@@ -1,19 +1,19 @@
 import { createRoot } from 'react-dom/client'
-import { Button } from './components/Button'
+import { LincButton } from './components/Button'
 
 export function DevApp() {
   return (
     <div style={{ padding: '20px' }}>
       <h1>Linc UI Development Test - Hot Reload Working!</h1>
-      <Button variant='contained' onClick={() => alert('Button clicked!')}>
+      <LincButton variant='contained' onClick={() => alert('Button clicked!')}>
         Test Button
-      </Button>
-      <Button variant='outlined' style={{ marginLeft: '10px' }}>
+      </LincButton>
+      <LincButton variant='outlined' style={{ marginLeft: '10px' }}>
         Outlined Button
-      </Button>
-      <Button variant='text' style={{ marginLeft: '10px' }}>
+      </LincButton>
+      <LincButton variant='text' style={{ marginLeft: '10px' }}>
         Text Button
-      </Button>
+      </LincButton>
     </div>
   )
 }

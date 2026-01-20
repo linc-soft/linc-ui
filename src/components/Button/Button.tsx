@@ -1,10 +1,10 @@
 import React from 'react'
 import {
-  Button as MuiButton,
-  ButtonProps as MuiButtonProps,
+  Button,
+  ButtonProps,
 } from '@mui/material'
 
-export interface ButtonProps extends Omit<MuiButtonProps, 'variant'> {
+export interface LincButtonProps extends Omit<ButtonProps, 'variant'> {
   /**
    * The variant of the button
    */
@@ -18,17 +18,18 @@ export interface ButtonProps extends Omit<MuiButtonProps, 'variant'> {
 /**
  * A customizable button component built on top of Material-UI Button
  * Hot reload test - this comment was added to test hot reload functionality
+ * @deprecated Use LincButton instead
  */
-export const Button: React.FC<ButtonProps> = ({
+export const LincButton: React.FC<LincButtonProps> = ({
   variant = 'contained',
   children,
   ...props
 }) => {
   return (
-    <MuiButton variant={variant} {...props}>
+    <Button variant={variant} {...props}>
       {children}
-    </MuiButton>
+    </Button>
   )
 }
 
-Button.displayName = 'Button'
+LincButton.displayName = 'LincButton'

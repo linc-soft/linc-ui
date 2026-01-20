@@ -26,6 +26,8 @@ export default defineConfig({
         'src/**/*.test.tsx',
         'src/**/*.spec.ts',
         'src/**/*.spec.tsx',
+        'src/**/*.stories.ts',
+        'src/**/*.stories.tsx',
       ],
     }),
   ],
@@ -56,8 +58,12 @@ export default defineConfig({
           '@emotion/styled': 'EmotionStyled',
         },
       },
+      // 添加 input 配置以明确指定要构建的入口
+      input: {
+        main: resolve(__dirname, 'src/index.ts'),
+      },
     },
-    sourcemap: true,
+    sourcemap: false,
     minify: 'esbuild',
     target: 'es2020',
   },

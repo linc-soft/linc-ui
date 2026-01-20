@@ -1,6 +1,6 @@
 // Component exports
-export { Button } from './Button';
-export type { ButtonProps } from './Button';
+export { Button } from './Button'
+export type { ButtonProps } from './Button'
 
 // Future components will be added here
 // export { Input } from './Input';

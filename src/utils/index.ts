@@ -5,4 +5,4 @@
 // export { someUtilityFunction } from './helpers';
 
 // Example utility function
-export const noop = () => {};
+export const noop = () => {}

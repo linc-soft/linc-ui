@@ -1,18 +1,18 @@
-import React from 'react';
+import React from 'react'
 import {
   Button as MuiButton,
   ButtonProps as MuiButtonProps,
-} from '@mui/material';
+} from '@mui/material'
 
 export interface ButtonProps extends Omit<MuiButtonProps, 'variant'> {
   /**
    * The variant of the button
    */
-  variant?: 'contained' | 'outlined' | 'text';
+  variant?: 'contained' | 'outlined' | 'text'
   /**
    * The content of the button
    */
-  children: React.ReactNode;
+  children: React.ReactNode
 }
 
 /**
@@ -28,7 +28,7 @@ export const Button: React.FC<ButtonProps> = ({
     <MuiButton variant={variant} {...props}>
       {children}
     </MuiButton>
-  );
-};
+  )
+}
 
-Button.displayName = 'Button';
+Button.displayName = 'Button'

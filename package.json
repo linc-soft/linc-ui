@@ -1,16 +1,17 @@
 {
   "name": "@lincsoft/linc-ui",
   "version": "1.0.0",
-  "description": "A modern UI component library built with TypeScript, Vite, Material-UI, and Storybook",
+  "description": "A modern UI component library built with Vite, Material-UI, TypeScript, and Storybook",
   "type": "module",
   "main": "./dist/linc-ui.cjs",
   "module": "./dist/linc-ui.js",
   "types": "./dist/index.d.ts",
+  "private": false,
   "exports": {
     ".": {
+      "types": "./dist/index.d.ts",
       "import": "./dist/linc-ui.js",
-      "require": "./dist/linc-ui.cjs",
-      "types": "./dist/index.d.ts"
+      "require": "./dist/linc-ui.cjs"
     }
   },
   "files": [
@@ -34,42 +35,44 @@
     "storybook"
   ],
   "author": "大连林创科技有限公司(songxiulin@linc-soft.com)",
-  "license": "MIT",
+  "license": "ISC",
   "peerDependencies": {
     "react": "^18.0.0",
     "react-dom": "^18.0.0"
   },
   "dependencies": {
-    "@emotion/react": "^11.11.0",
-    "@emotion/styled": "^11.11.0",
-    "@mui/material": "^5.15.0"
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^7.3.7"
   },
   "devDependencies": {
     "@eslint/js": "9.39.2",
-    "@storybook/addon-essentials": "^7.6.0",
-    "@storybook/addon-interactions": "^7.6.0",
-    "@storybook/addon-links": "^7.6.0",
-    "@storybook/blocks": "^7.6.0",
-    "@storybook/react": "^7.6.0",
-    "@storybook/react-vite": "^7.6.0",
-    "@storybook/testing-library": "^0.2.0",
-    "@types/react": "^18.2.0",
-    "@types/react-dom": "^18.2.0",
-    "@typescript-eslint/eslint-plugin": "^6.0.0",
-    "@typescript-eslint/parser": "^6.0.0",
-    "@vitejs/plugin-react": "^4.2.0",
-    "eslint": "^8.55.0",
-    "eslint-plugin-react-hooks": "^4.6.0",
-    "eslint-plugin-react-refresh": "^0.4.5",
-    "eslint-plugin-storybook": "^0.6.15",
+    "@storybook/addon-docs": "^10.1.11",
+    "@storybook/addon-links": "^10.1.11",
+    "@storybook/addon-vitest": "^10.1.11",
+    "@storybook/react": "^10.1.11",
+    "@storybook/react-vite": "^10.1.11",
+    "@types/react": "^18.3.27",
+    "@types/react-dom": "^18.3.7",
+    "@typescript-eslint/eslint-plugin": "^8.0.0-alpha.62",
+    "@typescript-eslint/parser": "^8.0.0-alpha.62",
+    "@vitejs/plugin-react": "^4.7.0",
+    "eslint": "^9.39.2",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.26",
+    "eslint-plugin-storybook": "^10.1.11",
     "globals": "17.0.0",
-    "prettier": "^3.1.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "storybook": "^7.6.0",
-    "typescript": "^5.3.0",
-    "vite": "^5.0.0",
-    "vite-plugin-dts": "^3.7.0"
+    "prettier": "^3.8.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "storybook": "^10.1.11",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-dts": "^3.9.1",
+    "vitest": "^4.0.17",
+    "playwright": "^1.57.0",
+    "@vitest/browser-playwright": "^4.0.17",
+    "@vitest/coverage-v8": "^4.0.17"
   },
   "packageManager": "pnpm@10.12.4",
   "engines": {

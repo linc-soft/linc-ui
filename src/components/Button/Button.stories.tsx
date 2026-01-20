@@ -1,5 +1,5 @@
-import type { Meta, StoryObj } from '@storybook/react';
-import { Button } from './Button';
+import type { Meta, StoryObj } from '@storybook/react-vite'
+import { Button } from './Button'
 
 const meta: Meta<typeof Button> = {
   title: 'Components/Button',
@@ -25,17 +25,17 @@ const meta: Meta<typeof Button> = {
       control: { type: 'boolean' },
     },
   },
-};
+}
 
-export default meta;
-type Story = StoryObj<typeof meta>;
+export default meta
+type Story = StoryObj<typeof meta>
 
 // Default button story
 export const Default: Story = {
   args: {
     children: 'Button',
   },
-};
+}
 
 // Primary button
 export const Primary: Story = {
@@ -44,7 +44,7 @@ export const Primary: Story = {
     variant: 'contained',
     color: 'primary',
   },
-};
+}
 
 // Secondary button
 export const Secondary: Story = {
@@ -53,7 +53,7 @@ export const Secondary: Story = {
     variant: 'contained',
     color: 'secondary',
   },
-};
+}
 
 // Outlined button
 export const Outlined: Story = {
@@ -61,7 +61,7 @@ export const Outlined: Story = {
     children: 'Outlined Button',
     variant: 'outlined',
   },
-};
+}
 
 // Text button
 export const Text: Story = {
@@ -69,7 +69,7 @@ export const Text: Story = {
     children: 'Text Button',
     variant: 'text',
   },
-};
+}
 
 // Disabled button
 export const Disabled: Story = {
@@ -77,7 +77,7 @@ export const Disabled: Story = {
     children: 'Disabled Button',
     disabled: true,
   },
-};
+}
 
 // Large button
 export const Large: Story = {
@@ -85,7 +85,7 @@ export const Large: Story = {
     children: 'Large Button',
     size: 'large',
   },
-};
+}
 
 // Small button
 export const Small: Story = {
@@ -93,4 +93,4 @@ export const Small: Story = {
     children: 'Small Button',
     size: 'small',
   },
-};
+}

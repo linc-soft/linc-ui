@@ -1,7 +1,7 @@
 /** @type {import("prettier").Config} */
 export default {
   // 基础格式化选项
-  semi: true,                    // 使用分号
+  semi: false,                  // 不使用分号
   singleQuote: true,            // 使用单引号
   quoteProps: 'as-needed',      // 仅在需要时为对象属性添加引号
   trailingComma: 'es5',         // 在ES5中有效的尾随逗号

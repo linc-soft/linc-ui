@@ -1,5 +1,5 @@
-import { createRoot } from 'react-dom/client';
-import { Button } from './components/Button';
+import { createRoot } from 'react-dom/client'
+import { Button } from './components/Button'
 
 export function DevApp() {
   return (
@@ -15,11 +15,11 @@ export function DevApp() {
         Text Button
       </Button>
     </div>
-  );
+  )
 }
 
-const container = document.getElementById('root');
+const container = document.getElementById('root')
 if (container) {
-  const root = createRoot(container);
-  root.render(<DevApp />);
+  const root = createRoot(container)
+  root.render(<DevApp />)
 }

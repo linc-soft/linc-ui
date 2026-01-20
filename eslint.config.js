@@ -47,6 +47,7 @@ export default [
       'no-var': 'error',
       'no-console': 'warn',
       'no-undef': 'off', // TypeScript handles this
+      '@typescript-eslint/no-empty-object-type': 'off',
     },
   },
   {

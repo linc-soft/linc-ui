@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 
 const Welcome = () => (
   <div style={{ padding: '20px', fontFamily: 'Arial, sans-serif' }}>

@@ -86,13 +86,18 @@ pnpm typecheck
 - `pnpm lint` - 运行 ESLint 检查代码质量
 - `pnpm format` - 使用 Prettier 格式化代码
 - `pnpm typecheck` - 执行 TypeScript 类型检查
+- `pnpm clean` - 清理 dist、storybook-static 和 node_modules 目录
 
 
 ## 技术栈
 
 该库使用以下技术：
 
-- **React** (^18.0.0) - 用于构建用户界面的 JavaScript 库
+- **React** (^19.2.3) - 用于构建用户界面的 JavaScript 库
+- **React DOM** (^19.2.3) - React 提供的用于操作 DOM 的包
+- **@types/react** (^19.2.8) - React 的 TypeScript 定义
+- **@types/react-dom** (^19.2.3) - React DOM 的 TypeScript 定义
+- **@vitejs/plugin-react** (^5.1.2) - 用于 React 项目的 Vite 插件
 - **Material-UI** (^7.3.7) - 流行的 React UI 框架
 - **Emotion** (^11.14.0, ^11.14.1) - 用于组件样式设置
 - **TypeScript** (^5.9.3) - 用于静态类型检查

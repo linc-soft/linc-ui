@@ -86,13 +86,18 @@ The following scripts are available in the `package.json`:
 - `pnpm lint` - Runs ESLint to check code quality
 - `pnpm format` - Formats code using Prettier
 - `pnpm typecheck` - Performs TypeScript type checking
+- `pnpm clean` - Cleans dist, storybook-static, and node_modules directories
 
 
 ## Tech Stack
 
 The library uses the following technologies:
 
-- **React** (^18.0.0) - A JavaScript library for building user interfaces
+- **React** (^19.2.3) - A JavaScript library for building user interfaces
+- **React DOM** (^19.2.3) - React package for working with the DOM
+- **@types/react** (^19.2.8) - TypeScript definitions for React
+- **@types/react-dom** (^19.2.3) - TypeScript definitions for React DOM
+- **@vitejs/plugin-react** (^5.1.2) - Vite plugin for React projects
 - **Material-UI** (^7.3.7) - A popular React UI framework
 - **Emotion** (^11.14.0, ^11.14.1) - For styling components
 - **TypeScript** (^5.9.3) - For static type checking
